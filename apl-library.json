@@ -1,20 +1,20 @@
 {
-  "name": "python_olm",
-  "package": "python-olm",
-  "version": "1.0.0",
-  "title": "مكتبة python_olm — مكتبة olm للغة APL للغة APL",
-  "description": "مكتبة olm للغة APL. كلمات عربية للغة APL تلف حزمة olm.",
-  "entry": "python_olm_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-olm"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_olm"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_olm"
+ "name": "python_olm",
+ "package": "python-olm",
+ "version": "1.0.0",
+ "title": "مكتبة python_olm للغة APL",
+ "description": "مكتبة olm للغة APL. كلمات عربية للغة APL تلف حزمة olm.",
+ "entry": "python_olm_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-olm"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_olm"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_olm"
 }
